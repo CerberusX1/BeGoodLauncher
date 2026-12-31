@@ -1,0 +1,5 @@
+*.exe
+Config.cs
+launcher_build.txt
+launcher.ini
+launcher_log.txt

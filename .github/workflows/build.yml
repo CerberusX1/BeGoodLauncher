@@ -1,0 +1,22 @@
+name: Build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  launcher:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        shell: powershell
+        run: ./build.ps1
+      - name: Upload the unsigned launcher
+        uses: actions/upload-artifact@v7
+        with:
+          name: BeGoodLauncher-unsigned
+          path: BeGoodLauncher.exe
+          if-no-files-found: error

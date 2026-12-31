@@ -1,0 +1,4 @@
+; Addresses built into BeGoodLauncher.exe by build.ps1. Once a launcher is published they are inside every copy players have:
+; never rename or delete the repo CerberusX1/BeGood, Release/version.txt or the files of its releases, and keep it public.
+VersionUrl=https://raw.githubusercontent.com/CerberusX1/BeGood/main/Release/version.txt
+PackUrl=https://github.com/CerberusX1/BeGood/releases/download/
