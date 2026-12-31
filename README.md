@@ -2,7 +2,7 @@
 
 A small launcher for Windows. It installs the horror game **Be Good**, keeps it up to date and repairs damaged files.
 
-The launcher is open source (MIT). The game it downloads is a separate program, is not open source, and is not part of this repository or of the launcher file.
+The launcher is open source (MIT). The game it downloads is a separate program, is not open source, and is not part of this repository or of the launcher file. The MIT license here covers only the files in this repository. It gives no rights to the game, its code, art, sounds or story, or to the name "Be Good": all rights to those are reserved.
 
 ## What it does
 
