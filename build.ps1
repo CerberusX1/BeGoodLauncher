@@ -1,6 +1,6 @@
 # builds BeGoodLauncher.exe (setup + launcher) with the C# compiler that comes with Windows (nothing to install)
 $h=$PSScriptRoot; $f="C:\Windows\Microsoft.NET\Framework64\v4.0.30319"
-$Build = Get-Date -Format "yyyyMMddHHmm"      # the launcher's own version: newer ones replace older ones (self-update)
+$Build = (Get-Date).ToUniversalTime().ToString("yyyyMMddHHmm")      # the launcher's own version: newer ones replace older ones (self-update)
 $Build | Set-Content "$h\launcher_build.txt" -NoNewline
 $ico = @("$h\launcher.ico", "$h\..\..\Build\Windows\Application.ico") | ? { Test-Path $_ } | select -First 1
 $v = (Get-Content "$h\launcher_version.txt" -Raw).Trim()      # the version players see: small fixes 2.0.1, new features 2.1.0; every published launcher gets a new one
