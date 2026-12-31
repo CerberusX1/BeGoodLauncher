@@ -15,7 +15,7 @@ The launcher is open source (MIT). The game it downloads is a separate program, 
 
 ## Download
 
-`BeGoodSetup.exe` from the [launcher release](https://github.com/CerberusX1/BeGood/releases/tag/launcher). Windows 10 or 11, 64-bit.
+Be Good is sold on [itch.io](https://cerberusx1.itch.io/be-good), and the launcher (`BeGoodSetup.exe`) comes with it. Windows 10 or 11, 64-bit.
 
 ## What it changes on your PC, and how to remove it
 
